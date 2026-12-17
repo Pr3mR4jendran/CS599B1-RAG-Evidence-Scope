@@ -1,0 +1,11 @@
+group	method	left	right	median_scoped_output_tokens	median_general_output_tokens	pairs	scored_pairs	left_correct	right_correct	left_only	right_only	tied_correct	tied_incorrect	left_spurious	right_spurious
+fictional	all	scoped	general	179.0	103.5	32	32	26	20	12	6	14	0	6	0
+fictional	full	scoped	general	184.0	102.5	8	8	6	6	2	2	4	0	2	0
+fictional	guarded_pairs	scoped	general	176.0	106.0	8	8	7	5	3	1	4	0	1	0
+fictional	mmr	scoped	general	192.5	105.0	8	8	6	4	4	2	2	0	2	0
+fictional	relevance	scoped	general	176.0	106.0	8	8	7	5	3	1	4	0	1	0
+natural	all	scoped	general	186.5	77.0	56	56	38	15	23	0	15	18	0	1
+natural	full	scoped	general	176.5	69.0	14	14	12	4	8	0	4	2	0	0
+natural	guarded_pairs	scoped	general	178.5	52.5	14	14	9	3	6	0	3	5	0	0
+natural	mmr	scoped	general	188.0	93.0	14	14	8	5	3	0	5	6	0	0
+natural	relevance	scoped	general	197.5	101.5	14	14	9	3	6	0	3	5	0	1

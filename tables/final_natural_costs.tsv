@@ -1,0 +1,8 @@
+method	n	evidence_tokens_median	reader_input_output_tokens_median	detector_tokens_median	sequential_seconds_median
+full	20	519.0	862.0	0.0	4.901
+relevance	20	248.5	590.5	0.0	4.633
+mmr	20	247.0	580.0	0.0	4.494
+detected_pairs	20	250.5	585.0	770.0	5.461
+state_first	20	249.5	591.0	814.5	5.732
+guarded_pairs	20	249.5	591.0	814.5	5.734
+llmlingua2	20	249.5	600.0	0.0	5.773

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="306" viewBox="0 0 730 306" role="img">
+<title>Complete answers on the same 20 RAMDocs questions</title>
+<rect width="730" height="306" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="18" fill="#1b2631">
+<text x="16" y="28" font-weight="bold">Complete answers on 20 ambiguous questions</text>
+<text x="16" y="65">Full context</text>
+<rect x="158" y="49" width="484" height="19" fill="#e6ebee"/>
+<rect x="158" y="49" width="435.6" height="19" fill="#626971"/>
+<text x="660" y="65">18/20</text>
+<text x="16" y="101">Paired</text>
+<rect x="158" y="85" width="484" height="19" fill="#e6ebee"/>
+<rect x="158" y="85" width="363.0" height="19" fill="#962538"/>
+<text x="660" y="101">15/20</text>
+<text x="16" y="137">TF-IDF</text>
+<rect x="158" y="121" width="484" height="19" fill="#e6ebee"/>
+<rect x="158" y="121" width="338.8" height="19" fill="#254D63"/>
+<text x="660" y="137">14/20</text>
+<text x="16" y="173">State-first</text>
+<rect x="158" y="157" width="484" height="19" fill="#e6ebee"/>
+<rect x="158" y="157" width="338.8" height="19" fill="#254D63"/>
+<text x="660" y="173">14/20</text>
+<text x="16" y="209">MMR</text>
+<rect x="158" y="193" width="484" height="19" fill="#e6ebee"/>
+<rect x="158" y="193" width="290.4" height="19" fill="#254D63"/>
+<text x="660" y="209">12/20</text>
+<text x="16" y="245">LLMLingua-2</text>
+<rect x="158" y="229" width="484" height="19" fill="#e6ebee"/>
+<rect x="158" y="229" width="169.4" height="19" fill="#254D63"/>
+<text x="660" y="245">7/20</text>
+<text x="16" y="284" font-size="16">Qwen3-4B with 256 evidence tokens. Full context uses all supplied passages.</text>
+</g></svg>

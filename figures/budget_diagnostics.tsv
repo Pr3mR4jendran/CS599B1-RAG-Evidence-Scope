@@ -1,0 +1,14 @@
+method	cap	questions	binding	correct_binding	median_ids	min_trials	median_trials	max_trials	lost_vs_full	gained_vs_full
+full	0	20	0	0	12.5	0	0.0	0	0	0
+detected_pairs	256	20	20	15	7.0	0	0.0	0	4	1
+relevance	128	20	20	6	3.5	0	0.0	0	12	0
+relevance	256	20	20	14	7.0	0	0.0	0	4	0
+relevance	512	20	10	8	12.0	0	0.0	0	1	1
+state_first	256	20	20	14	7.0	0	0.0	0	4	0
+mmr	128	20	20	3	4.0	0	0.0	0	15	0
+mmr	256	20	20	12	7.0	0	0.0	0	6	0
+mmr	512	20	10	6	11.5	0	0.0	0	2	0
+llmlingua2	256	20	20	7	12.5	2	5.0	6	11	0
+guarded_pairs	128	20	20	6	3.5	0	0.0	0	12	0
+guarded_pairs	256	20	20	14	7.0	0	0.0	0	4	0
+guarded_pairs	512	20	10	8	12.0	0	0.0	0	1	1

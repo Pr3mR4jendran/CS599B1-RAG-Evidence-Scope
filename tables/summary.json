@@ -1,0 +1,37 @@
+{
+  "source_decisions": {
+    "unclear": 4,
+    "exclude": 8,
+    "include": 20
+  },
+  "counts": {
+    "total": 956,
+    "eligible": 753,
+    "excluded": 203,
+    "runs": {
+      "final-v1": 528,
+      "learned-final-v1": 112,
+      "transfer-v1": 60,
+      "poster-v1": 212,
+      "learned-poster-v1": 44
+    },
+    "capped": {
+      "final-v1": 8,
+      "learned-final-v1": 1,
+      "transfer-v1": 1
+    },
+    "absent_literal_ids": {
+      "final-v1": 15,
+      "learned-final-v1": 3,
+      "transfer-v1": 1,
+      "poster-v1": 4
+    },
+    "distinct_contexts": 350,
+    "distinct_answers": 435
+  },
+  "unique_method_rows": 687,
+  "primary_rows": 308,
+  "development_rows": 146,
+  "scores_exclude_unclear": true,
+  "original_reviewed_answers_reused": 19
+}

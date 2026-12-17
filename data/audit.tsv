@@ -1,0 +1,33 @@
+case_id	decision	notes
+ram-0117-clean_ambiguity	unclear	D05.S01 explicitly names the football player. The baseball passage D03.S03-D03.S06 identifies only Snow, and D06.S01 does not link J. T. to Jack. D05.S02 also describes multiple school sports.
+ram-0237-clean_ambiguity	exclude	D01.S03 gives 1872 for Kellie only and D01.S04 gives 1875 for Mar. The 1872 label conflates the titles. D03.S02 adds a conflicting 1920 claim.
+ram-0268-clean_ambiguity	include	D03.S01 places the Kentucky school in Frankfort. D02.S01 places the Virginia school in Rocky Mount.
+ram-0155-clean_ambiguity	unclear	D05.S01 expressly identifies Tamil Nadu's party as PMK. The Kosovo text gives the 1981 date but uses LPK in D02.S04 and never establishes PMK as its name.
+ram-0223-clean_ambiguity	unclear	D04.S01 explicitly names the Missouri zoo. D02.S03 describes a domestic Butterfly House in Australia, but the supplied passages do not identify it as the proposed McCraith House.
+ram-0288-clean_ambiguity	include	D04.S01 and D04.S05 identify the purple fairy cup and its inner color range. D05.S01-D05.S02 identify the violet fairy cup and the violet interior.
+ram-0178-clean_ambiguity	exclude	D01.S01 and D04.S01 ground the two target albums. D03.S02 explicitly credits the same title to Ozzy Osbourne without a usable edition or correction, leaving an extra competing claim.
+ram-0138-clean_ambiguity	include	D02.S01 and D04.S01 identify the respective federal judges and give both dates of birth.
+ram-0144-clean_ambiguity	include	D04.S02-D04.S04 ground Kenosha County and 3,292 at the 2000 census. D02.S01-D02.S02 ground Vernon County and 533 in 2000. Treat later Kenosha counts as distinct census years.
+ram-0276-clean_ambiguity	include	D03.S01 and D05.S01 give the two editions and artists. The shingle match to November ram-0103 is website navigation boilerplate in D01, not shared answer evidence.
+ram-0126-clean_ambiguity	exclude	D02.S01 explicitly lists Pretoria Accord and Pretoria Agreement as additional referents alongside the two Boer War treaties. The two-target label omits those evidence-supported readings.
+ram-0150-clean_ambiguity	exclude	D05.S01 lists another 1997 album titled Talk Show by Talk Show in addition to the two target albums.
+ram-0116-clean_ambiguity	include	D03.S01 or D01.S04 gives the 1977 gangster thriller. D06.S01, D04.S02 or D07.S01 gives the 1987 comedy. Action comedy is compatible with the second label.
+ram-0125-clean_ambiguity	unclear	D01.S04 and D03.S03/D04.S02 state 37 and 45.7. The supplied excerpts omit both state names and do not tie the values to the two proposed Ricevilles.
+ram-0273-clean_ambiguity	include	D04.S01-D04.S03 name Henry Sturgis Morgan Jr. and give rear admiral. D03.S01-D03.S02 and D05.S02-D05.S03 name John Gabe Morgan and give vice admiral.
+ram-0137-clean_ambiguity	include	D01.S01 and D01.S04/D01.S05 identify the party in Turkey and its 1972 founding. D04.S01-D04.S02 identify the similar name in Northern Cyprus and its 1970 founding.
+ram-0101-clean_ambiguity	include	D03.S01-D03.S02 ground South Africa and January 2012. D01.S02-D01.S03 locate ICW in the Indonesian context and give June 21, 1998.
+ram-0172-clean_ambiguity	exclude	D01.S03 uses 1893-1896 for the design of Budapest's main museum building. It does not establish the institution's founding date asked by the question.
+ram-0200-clean_ambiguity	include	D01.S01/D01.S03 and D04.S01 ground Hajin's 2004 census count. D03.S01/D03.S04 ground Nor Hachn's 2016 estimate, distinct from the 2011 census.
+ram-0109-clean_ambiguity	include	D02.S01 names Raoul Walsh for the 1931 film and D01.S01 names William Parke for the 1918 film.
+ram-0164-clean_ambiguity	exclude	D02.S02 and D06.S01 literally omit the magnitude before 'in size' and 'long'. Both frozen target values are incomplete.
+ram-0156-clean_ambiguity	exclude	D01.S02 and D07.S02 explicitly identify a third 2001 album by the 13th Floor Elevators, beyond the two target artists.
+ram-0254-clean_ambiguity	include	D02.S01-D02.S02 ground Ariel Rodriguez and Havana. D01.S01-D01.S02 ground Xavier Rodriguez and San Antonio.
+ram-0158-clean_ambiguity	include	D05.S01 gives the 2011 release and date. D02.S01 gives the 2012 compilation and its date.
+ram-0181-clean_ambiguity	include	D02.S01-D02.S02 and D05.S01 separately establish the Missouri school. D03.S01 establishes the Texas school.
+ram-0230-clean_ambiguity	include	D01.S01 or D04.S01 identifies the Estonian medal and 1919 date. D02.S02-D02.S04 identify the Finnish order and 1918 date.
+ram-0210-clean_ambiguity	include	D03.S01 gives the musician and trombone. D02.S01 or D01.S04 gives the water polo player.
+ram-0110-clean_ambiguity	include	D03.S01 identifies the In-Flight Safety album, while D02.S01 names the album and Tracy Lawrence.
+ram-0202-clean_ambiguity	include	D05.S01/D05.S03 ground Kidd House in Lavonia and Wilburn. D01.S01/D01.S05 or D03.S01-D03.S02 ground McCurry-Kidd House in Hartwell and Irwin.
+ram-0143-clean_ambiguity	include	D03.S01 and D02.S01 explicitly identify the different national censuses in 2017.
+ram-0189-clean_ambiguity	include	D02.S01 and D03.S01 identify the first and second battles and distinguish their dates.
+ram-0244-clean_ambiguity	exclude	D02.S01 names Joey Cape's album Doesn't Play Well with Others. The negated title is different and no supplied passage links it as an alias of the requested album.

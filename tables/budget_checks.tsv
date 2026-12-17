@@ -1,0 +1,10 @@
+method	cap	n	correct	scored	both_retained	retention_decidable	wins_vs_256	losses_vs_256	median_evidence_tokens
+relevance	128	20	6	20	7	17	0	8	124.0
+relevance	256	20	14	20	15	19	0	0	248.5
+relevance	512	20	18	20	19	19	5	1	398.5
+mmr	128	20	3	20	4	15	0	9	122.5
+mmr	256	20	12	20	13	19	0	0	247.0
+mmr	512	20	16	20	19	20	5	1	426.5
+guarded_pairs	128	20	6	20	7	17	1	9	124.0
+guarded_pairs	256	20	14	20	14	18	0	0	249.5
+guarded_pairs	512	20	18	20	19	19	5	1	398.5

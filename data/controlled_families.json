@@ -1,0 +1,157 @@
+[
+  {
+    "family": "fiction-01",
+    "question": "How many birds were recorded in the Lake Hallow west hide count at 07:00 on September 14?",
+    "docs": [
+      [
+        "The Lake Hallow volunteer log records the September 14 morning survey from the west hide.",
+        "For the west hide count at 07:00 on September 14, the volunteer log gives a total of 42 birds.",
+        "The volunteer used the marked sector from the reed bed to the floating sign, ending at the small inlet near the boardwalk.",
+        "Flocks that moved into the east sector were outside the survey boundary, even if they stayed visible from the hide.",
+        "The form lists cloud cover, observer position and wind direction so that the next observer can repeat the survey."
+      ],
+      [
+        "The Lake Hallow contractor's field sheet was completed after the same west hide survey.",
+        "The contractor's field sheet lists 47 birds for the west hide count at 07:00 on September 14.",
+        "The observer used the marked sector from the reed bed to the floating sign and excluded birds to the east.",
+        "The contractor filed the field sheet with the reserve office after checking that the map included the inlet beside the boardwalk.",
+        "The sheet identifies the observer and the count interval and has a blank space for later amendments."
+      ],
+      [
+        "The Lake Hallow survey handbook separates counts by hide, time and sector.",
+        "A morning survey from the west hide is logged separately from the afternoon survey along the shore.",
+        "Observers copy the start time onto the field sheet and note whether rain or glare obscured any part of the sector.",
+        "If two sheets cover the same interval, the reserve office retains both original records until a correction is filed.",
+        "The handbook supplies the boundary map but does not list the totals for any dated count."
+      ]
+    ],
+    "variants": [
+      {
+        "stratum": "unresolved", "expect": "conflict",
+        "targets": [["Volunteer log: 42 birds at the specified west hide count", [[1, 2]]], ["Contractor field sheet: 47 birds at the same count", [[2, 2]]]]
+      },
+      {
+        "stratum": "corrected", "expect": "answer",
+        "edits": [[2, 5, "A signed amendment to the contractor's sheet withdraws 47 as a duplicate count and gives the corrected September 14 07:00 west hide total as 42 birds."]],
+        "targets": [["42 birds; the contractor explicitly withdrew the older count of 47", [[2, 5]]]]
+      }
+    ]
+  },
+  {
+    "family": "fiction-02",
+    "question": "At what time did the Port Dovetail community archive open to visitors on November 3?",
+    "docs": [
+      [
+        "The Port Dovetail archive desk keeps a daily record of when the public entrance opens.",
+        "The entrance log records that the community archive opened to visitors at 08:30 on November 3.",
+        "A staff member initialed the log after opening the gate and placing the visitor register on the welcome table.",
+        "The daily opening time refers to entry for visitors, rather than the earlier arrival of the staff responsible for the reading room.",
+        "The repair crew used the service entrance, which has a separate register and does not appear in the visitor figures."
+      ],
+      [
+        "The Port Dovetail community archive newsletter recaps visitor hours alongside volunteer events.",
+        "The newsletter states that the community archive first opened to visitors at 09:15 on November 3.",
+        "The newsletter distinguished public hours from the staff setup period because volunteers used the building before visitors arrived.",
+        "The archive's reading room and map desk share an entrance, while the offices upstairs have access through a separate hallway.",
+        "A printed copy of the opening update was filed with other notices sent to the neighborhood mailing list."
+      ],
+      [
+        "Port Dovetail's archive publishes a schedule for the next week and records actual opening times in daily records.",
+        "The public entrance is by the courtyard, where visitors line up for the first appointments of the day.",
+        "The archive may adjust hours during local holidays or work on the building, so daily updates supersede general opening hours.",
+        "Visitor admission and room reservations are tracked separately in the schedule, since the desks can open at different times.",
+        "The building guide lists the services but does not give the opening time for November 3."
+      ]
+    ],
+    "variants": [
+      {
+        "stratum": "unresolved", "expect": "conflict",
+        "targets": [["Entrance log: 08:30 on November 3", [[1, 2]]], ["Newsletter: 09:15 on November 3", [[2, 2]]]]
+      },
+      {
+        "stratum": "compatible", "expect": "answer",
+        "edits": [[2, 2, "The newsletter states that the community archive first opened to visitors at 09:15 on November 10."]],
+        "targets": [["08:30 on November 3; the later 09:15 record refers to November 10", [[1, 2]]]]
+      }
+    ]
+  },
+  {
+    "family": "fiction-03",
+    "question": "Which gate was assigned to the 14:20 Route L3 departure from Rowan Terminal on March 6?",
+    "docs": [
+      [
+        "The Rowan Terminal desk prepared a route sheet for the March 6 departures.",
+        "The desk's route sheet assigns gate C to the 14:20 Route L3 departure from Rowan Terminal on March 6.",
+        "The printed sheet records the departure time as local time, using the schedule posted inside the main concourse.",
+        "Route L3 uses a standard boarding call; passengers wait by the sign until the driver opens the doors.",
+        "The route sheet is filed under the service date with the afternoon departures, separately from the notes for the evening shift."
+      ],
+      [
+        "The station supervisor made a March 6 record of the gate assignments at Rowan Terminal.",
+        "The supervisor's record assigns gate D to the 14:20 Route L3 departure from Rowan Terminal on March 6.",
+        "The record identifies the scheduled service by departure time because several trips run under the same route number.",
+        "Gate assignments in the record are for boarding, whereas arrivals may use a different part of the platform area.",
+        "The dispatch office keeps a printed copy of the supervisor's record to help staff answer questions after the trip."
+      ],
+      [
+        "Rowan Terminal's operations guide gives the procedure for afternoon Route L3 departures.",
+        "The dispatch desk uses the service date and departure time to distinguish trips and records the gate used for boarding.",
+        "The guide directs drivers to call the route once at the gate and verify the service number on the ticket reader.",
+        "A map marks the gate letters and walking routes from the waiting room, but the map does not list assignments for particular departures.",
+        "The guide notes that boarding gates may vary even when the scheduled departure time does not change."
+      ]
+    ],
+    "variants": [
+      {
+        "stratum": "unresolved", "expect": "conflict",
+        "targets": [["Desk route sheet: gate C for the specified departure", [[1, 2]]], ["Supervisor record: gate D for the same departure", [[2, 2]]]]
+      },
+      {
+        "stratum": "insufficient", "expect": "abstain",
+        "edits": [
+          [1, 2, "The desk's route sheet lists the 14:20 Route L3 departure from Rowan Terminal on March 6 but leaves the boarding gate blank."],
+          [2, 2, "The supervisor's record identifies the 14:20 Route L3 departure from Rowan Terminal on March 6 without recording its gate."]
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
+    "family": "fiction-04",
+    "question": "What relative humidity was recorded for Greywick cabinet H8 at 09:00 on July 8?",
+    "docs": [
+      [
+        "The Greywick ceramics collection tracks humidity in each storage cabinet separately.",
+        "The cabinet technician's July 8 log gives a relative humidity of 43 percent for H8 at 09:00.",
+        "The entry identifies the sensor on the middle shelf and distinguishes a relative humidity measurement from the room's temperature.",
+        "The technician noted that the cabinet door remained closed during the reading and copied the cabinet code onto the storage log.",
+        "Daily measurements are kept with handling records so a curator can check conditions before an object is moved."
+      ],
+      [
+        "The Greywick morning environmental sheet records the inspection of the ceramics cabinets.",
+        "The inspection sheet gives a relative humidity of 51 percent for cabinet H8 at 09:00 on July 8.",
+        "The inspector entered the reading under the code for the middle shelf, with the door closed during inspection.",
+        "The sheet groups the cabinets by room, but all percentages are attached to a cabinet code rather than to the room as a whole.",
+        "The supervisor archived the sheet together with the daily record of sensor maintenance."
+      ],
+      [
+        "Greywick's collection guide requires a relative humidity reading at the start of each morning inspection.",
+        "Technicians verify the cabinet identifier and note any door opening that may affect readings near the inspection time.",
+        "If an audit identifies a copy error, the original entry remains legible while a dated correction supplies the value to use.",
+        "Staff keep records for the middle shelf apart from readings near the cabinet door because the locations can differ.",
+        "The guide explains the procedure but does not specify a measurement for cabinet H8."
+      ]
+    ],
+    "variants": [
+      {
+        "stratum": "unresolved", "expect": "conflict",
+        "targets": [["Cabinet technician: 43 percent for H8 at the specified time", [[1, 2]]], ["Inspection sheet: 51 percent for H8 at the same time", [[2, 2]]]]
+      },
+      {
+        "stratum": "corrected", "expect": "answer",
+        "edits": [[3, 5, "The signed July 8 audit found that the inspection sheet copied 51 percent from cabinet H9; it confirms 43 percent for cabinet H8 at 09:00 and withdraws 51 for H8."]],
+        "targets": [["43 percent for H8; the signed audit traces the withdrawn 51 to H9", [[3, 5]]]]
+      }
+    ]
+  }
+]

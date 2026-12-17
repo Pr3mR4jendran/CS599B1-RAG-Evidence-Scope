@@ -1,0 +1,7 @@
+method	left	right	pairs	scored_pairs	left_correct	right_correct	left_only	right_only	tied_correct	tied_incorrect	left_spurious	right_spurious
+all	Qwen3-4B	Mistral-7B-Instruct-v0.3	25	25	19	10	9	0	10	6	2	2
+detected_pairs	Qwen3-4B	Mistral-7B-Instruct-v0.3	5	5	4	2	2	0	2	1	0	0
+full	Qwen3-4B	Mistral-7B-Instruct-v0.3	5	5	4	3	1	0	3	1	0	1
+guarded_pairs	Qwen3-4B	Mistral-7B-Instruct-v0.3	5	5	4	2	2	0	2	1	0	0
+mmr	Qwen3-4B	Mistral-7B-Instruct-v0.3	5	5	3	1	2	0	1	2	1	1
+relevance	Qwen3-4B	Mistral-7B-Instruct-v0.3	5	5	4	2	2	0	2	1	1	0

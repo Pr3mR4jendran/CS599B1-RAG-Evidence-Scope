@@ -1,0 +1,33 @@
+run	case_id	method	cap	prompt	capped	absent_passage_ids	source_decision	answer_id
+final-v1	ram-0117-clean_ambiguity	detected_pairs	256	scoped	1		unclear	
+final-v1	ram-0117-clean_ambiguity	relevance	512	scoped	1		unclear	
+final-v1	ram-0117-clean_ambiguity	guarded_pairs	512	scoped	1		unclear	
+final-v1	ram-0237-clean_ambiguity	guarded_pairs	512	scoped	1	D03.S03	exclude	
+final-v1	ram-0155-clean_ambiguity	full	0	scoped	0	D01.S04	unclear	
+final-v1	ram-0155-clean_ambiguity	mmr	512	scoped	0	D01.S04	unclear	
+final-v1	ram-0273-clean_ambiguity	relevance	128	scoped	0	D04.S03	include	A18-08
+final-v1	ram-0273-clean_ambiguity	guarded_pairs	128	scoped	0	D04.S03	include	A18-08
+final-v1	ram-0137-clean_ambiguity	relevance	256	scoped	1		include	A05-03
+final-v1	ram-0137-clean_ambiguity	guarded_pairs	256	scoped	1		include	A05-03
+final-v1	ram-0137-clean_ambiguity	state_first	256	scoped	1		include	A05-03
+final-v1	ram-0156-clean_ambiguity	relevance	512	scoped	1		exclude	
+final-v1	fiction-final-archive-corrected	relevance	256	scoped	0	D04.S04	include	A22-01
+final-v1	fiction-final-archive-corrected	mmr	256	scoped	0	D04.S04	include	A22-03
+final-v1	fiction-final-archive-corrected	detected_pairs	256	scoped	0	D04.S04	include	A22-01
+final-v1	fiction-final-archive-corrected	guarded_pairs	256	scoped	0	D04.S04	include	A22-01
+final-v1	fiction-final-archive-corrected	state_first	256	scoped	0	D04.S04	include	A22-01
+final-v1	fiction-final-garden-corrected	relevance	256	scoped	0	D03.S03	include	A34-03
+final-v1	fiction-final-garden-corrected	detected_pairs	256	scoped	0	D03.S03	include	A34-03
+final-v1	fiction-final-garden-corrected	guarded_pairs	256	scoped	0	D03.S03	include	A34-03
+final-v1	fiction-final-garden-corrected	state_first	256	scoped	0	D03.S03	include	A34-03
+final-v1	fiction-final-canal-insufficient	mmr	256	scoped	0	D03.S03	include	A27-01
+learned-final-v1	ram-0137-clean_ambiguity	relevance	256	scoped	1		include	A05-03
+learned-final-v1	ram-0181-clean_ambiguity	llmlingua2	256	scoped	0	D03.S07	include	A10-02
+learned-final-v1	fiction-final-archive-corrected	relevance	256	scoped	0	D04.S04	include	A22-01
+learned-final-v1	fiction-final-garden-corrected	relevance	256	scoped	0	D03.S03	include	A34-03
+transfer-v1	ram-0117-clean_ambiguity	full	0	scoped	1		unclear	
+transfer-v1	ram-0155-clean_ambiguity	full	0	scoped	0	D01.S04	unclear	
+poster-v1	ram-0139-clean_ambiguity	document_balanced	256	scoped	0	D02.S02	include	A46-03
+poster-v1	ram-0231-clean_ambiguity	mmr	256	scoped	0	D06.S06	include	A52-07
+poster-v1	ram-0105-clean_ambiguity	document_balanced	256	scoped	0	D03.S03	include	A45-11
+poster-v1	fiction-01-unresolved	mmr	256	scoped	0	D01.S03	include	A60-06
